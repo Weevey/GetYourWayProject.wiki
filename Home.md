@@ -1,1 +1,1 @@
-Welcome to the GetYourWayProject wiki!
+Welcome to the GetYourWayProject wiki.
