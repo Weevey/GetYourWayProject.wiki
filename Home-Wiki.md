@@ -3,12 +3,12 @@
 GetYourWay is a website that pulls flight data API allowing users to search for flights. The API pulls data from the amadeus flight api and aggregates it to provide comprehensive flight information.
 
 ### Tech Stack
-Java
-Spring
-JavaScript
-React
-CSS
-HTML
+* Java
+* Spring
+* JavaScript
+* React
+* CSS
+* HTML
 
 
 ### Installation
